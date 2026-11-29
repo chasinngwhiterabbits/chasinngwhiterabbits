@@ -10,7 +10,7 @@ ${\space}$
 <table align="center">
   <tr>
     <td align="center" colspan="3">
-   ${\color{#bfb29f} ᨳ}$ ${\color{#85674f} (//✚ \space . \space \space < )}$    
+   ${\color{#bfb29f} ᨳ}$ ${\color{#85674f} (//✚ \space . \space \space < \space \space ⋮)}$    
       <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=✃&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
